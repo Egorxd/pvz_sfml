@@ -1,0 +1,122 @@
+СПИСОК ФАЙЛОВ, КОТОРЫЕ КОД ПЫТАЕТСЯ ЗАГРУЗИТЬ
+============================================
+
+1. ШРИФТ
+--------
+assets/fonts/main.ttf
+
+2. ФОНЫ
+-------
+assets/images/backgrounds/menu_background.png
+assets/images/backgrounds/settings_background.png
+assets/images/backgrounds/level_day.png
+assets/images/backgrounds/level_night.png
+assets/images/backgrounds/level_wild_west.png
+assets/images/backgrounds/level_lost_city.png
+assets/images/backgrounds/level_egypt.png
+assets/images/backgrounds/win_background.png
+assets/images/backgrounds/lose_background.png
+
+3. РАСТЕНИЯ
+-----------
+assets/images/plants/peashooter.png
+assets/images/plants/wallnut.png
+assets/images/plants/sunflower.png
+assets/images/plants/repeater.png
+assets/images/plants/cherry_bomb.png
+assets/images/plants/tallnut.png
+assets/images/plants/pea_pod.png
+assets/images/plants/cabbage_pult.png
+assets/images/plants/endurian.png
+assets/images/plants/sun_shroom.png
+assets/images/plants/puff_shroom.png
+
+4. ЗОМБИ
+--------
+assets/images/zombies/basic_zombie.png
+assets/images/zombies/football_zombie.png
+assets/images/zombies/flag_zombie.png
+assets/images/zombies/cone_zombie.png
+assets/images/zombies/bucket_zombie.png
+assets/images/zombies/gargantuar.png
+assets/images/zombies/ra_zombie.png
+assets/images/zombies/imp_zombie.png
+
+5. СНАРЯДЫ
+----------
+assets/images/projectiles/pea.png
+assets/images/projectiles/cabbage.png
+assets/images/projectiles/spore.png
+
+6. UI / ДОП. ОБЪЕКТЫ
+--------------------
+assets/images/ui/mower_day.png
+assets/images/ui/mower_night.png
+assets/images/ui/mower_wild_west.png
+assets/images/ui/mower_lost_city.png
+assets/images/ui/mower_egypt.png
+
+7. ЗВУКИ
+--------
+assets/audio/music/menu_theme.ogg
+assets/audio/music/battle_theme.ogg
+
+assets/audio/sfx/click.wav
+assets/audio/sfx/shoot.wav
+assets/audio/sfx/plant.wav
+assets/audio/sfx/boom.wav
+assets/audio/sfx/sun.wav
+assets/audio/sfx/hit.wav
+assets/audio/sfx/mower.wav
+assets/audio/sfx/win.wav
+assets/audio/sfx/lose.wav
+
+КАРТИНКИ
+================================
+
+ФОНЫ:
+- menu_background.png — фон меню выбора уровня
+- settings_background.png — фон настроек
+- level_day.png — дневная локация
+- level_night.png — ночная локация
+- level_wild_west.png — дикий запад
+- level_lost_city.png — затерянный город
+- level_egypt.png — древний Египет
+- win_background.png — экран победы
+- lose_background.png — экран поражения
+
+РАСТЕНИЯ:
+- peashooter.png — горохострел
+- wallnut.png — стена-орех
+- sunflower.png — подсолнух
+- repeater.png — повторитель
+- cherry_bomb.png — вишневая бомба
+- tallnut.png — высокий орех
+- pea_pod.png — гороховый стручок
+- cabbage_pult.png — кочан капусты
+- endurian.png — эндуриан
+- sun_shroom.png — солнечный гриб
+- puff_shroom.png — гриб-стрелок
+
+ЗОМБИ:
+- basic_zombie.png — обычный зомби
+- football_zombie.png — зомби-футболист
+- flag_zombie.png — зомби с флагом
+- cone_zombie.png — зомби с конусом
+- bucket_zombie.png — зомби с ведром
+- gargantuar.png — Гаргантюа
+- ra_zombie.png — зомби Ра
+- imp_zombie.png — зомби-бес
+
+СНАРЯДЫ:
+- pea.png — горошина
+- cabbage.png — кочан капусты
+- spore.png — спора гриба-стрелка
+
+ОБЪЕКТЫ ЛИНИЙ:
+- mower_day.png — газонокосилка
+- mower_night.png — аналог для ночной карты
+- mower_wild_west.png — аналог для дикого запада
+- mower_lost_city.png — аналог для затерянного города
+- mower_egypt.png — аналог для древнего Египта
+
